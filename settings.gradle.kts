@@ -1,4 +1,6 @@
-rootProject.name = "dev.hytalemodding"
+import dev.scaffoldit.hytale.wire.HytaleManifest
+
+rootProject.name = "Computation"
 
 plugins {
     // See documentation on https://scaffoldit.dev
@@ -21,8 +23,12 @@ hytale {
     }
 
     manifest {
-        Group = "HytaleModding"
-        Name = "ExamplePlugin"
-        Main = "dev.hytalemodding.ExamplePlugin"
+        Group = "TechTastic"
+        Name = "Computation"
+        Main = "io.github.techtastic.computation.ComputationPlugin"
+        Version = "1.0.0"
+        Description = "Adding multi-language Computers to Hytale!"
+        Authors = listOf(HytaleManifest.Author("TechTastic"))
+        Website = "https://github.com/TechTastic/Computation"
     }
 }
