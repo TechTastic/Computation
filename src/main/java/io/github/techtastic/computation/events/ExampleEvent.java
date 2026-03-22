@@ -1,4 +1,4 @@
-package dev.hytalemodding.events;
+package io.github.techtastic.computation.events;
 
 import com.hypixel.hytale.server.core.Message;
 import com.hypixel.hytale.server.core.entity.entities.Player;
